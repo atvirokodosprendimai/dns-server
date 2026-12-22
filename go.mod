@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/glebarez/sqlite v1.11.0
-	github.com/go-chi/chi/v5 v5.2.5
+	github.com/go-chi/chi/v5 v5.5.0
 	github.com/miekg/dns v1.1.72
 	github.com/pressly/goose/v3 v3.26.0
 	github.com/starfederation/datastar-go v1.1.0
