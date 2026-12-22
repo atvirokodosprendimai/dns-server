@@ -1,2 +1,3 @@
 *.db
 dns-server
+dashboard-endpoints.json
