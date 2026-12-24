@@ -9,7 +9,7 @@ require (
 	github.com/pressly/goose/v3 v3.26.0
 	github.com/starfederation/datastar-go v1.1.0
 	golang.org/x/crypto v0.60.0
-	gorm.io/gorm v1.31.1
+	gorm.io/gorm v1.31.2
 )
 
 require (
