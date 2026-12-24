@@ -7,7 +7,7 @@ require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/miekg/dns v1.1.72
 	github.com/pressly/goose/v3 v3.26.0
-	github.com/starfederation/datastar-go v1.1.0
+	github.com/starfederation/datastar-go v1.2.2
 	golang.org/x/crypto v0.60.0
 	gorm.io/gorm v1.31.1
 )
